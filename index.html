@@ -1,0 +1,214 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LPG Gas Detector - ₹999 Safety Device</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: #111827;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #22c55e;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(to right, #111827, #1f2937);
+}
+
+.hero h2 {
+    font-size: 32px;
+}
+
+.price {
+    font-size: 28px;
+    color: #facc15;
+    margin: 10px 0;
+}
+
+/* BUTTON STYLE (LINK STYLE) */
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #22c55e;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+/* SECTIONS */
+section {
+    padding: 40px 20px;
+}
+
+/* FEATURES */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #1f2937;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* DEMO */
+.demo {
+    text-align: center;
+    background: #111827;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.sensor {
+    width: 120px;
+    height: 120px;
+    margin: 20px auto;
+    border-radius: 50%;
+    background: #374151;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+
+    animation: safeMode 6s infinite;
+}
+
+/* CSS ONLY SIMULATION */
+@keyframes safeMode {
+    0% {
+        background: #374151;
+        content: "SAFE";
+        color: white;
+    }
+    50% {
+        background: red;
+        color: white;
+        transform: scale(1.1);
+    }
+    100% {
+        background: #374151;
+    }
+}
+
+.alarm {
+    color: red;
+    font-size: 18px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    100% { opacity: 0.3; }
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111827;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Smart LPG Gas Detector</h1>
+    <p>Automatic Gas Leak Detection + Auto Shutoff System</p>
+</header>
+
+<div class="hero">
+    <h2>Protect Your Home & Family</h2>
+    <p>Fast detection + automatic safety response</p>
+    <div class="price">Only ₹999</div>
+
+    <!-- hyperlink instead of button -->
+    <a class="btn" href="https://wa.me/91XXXXXXXXXX">Buy on WhatsApp</a>
+    <a class="btn" href="#features">View Features</a>
+</div>
+
+<section id="features">
+    <h2>Key Features</h2>
+    <div class="features">
+        <div class="card">🔥 LPG Gas Leak Sensor</div>
+        <div class="card">🚨 Loud Alarm System</div>
+        <div class="card">🛑 Auto Gas Shutoff Support</div>
+        <div class="card">⚡ Fast Reaction System</div>
+        <div class="card">🏠 Kitchen Safety Device</div>
+        <div class="card">🔋 Low Power Usage</div>
+    </div>
+</section>
+
+<section class="demo">
+    <h2>Live Demo (CSS Simulation)</h2>
+    <p>System continuously checks for gas leaks</p>
+
+    <div class="sensor">SAFE</div>
+
+    <div class="alarm">⚠ GAS LEAK ALERT SYSTEM ACTIVE</div>
+
+    <p style="color:#9ca3af;">
+        (This is a visual simulation only)
+    </p>
+</section>
+
+<section>
+    <h2>How It Works</h2>
+    <div class="card">
+        <p>
+        1. Sensor monitors LPG gas in air<br>
+        2. Detects leakage instantly<br>
+        3. Alarm activates automatically<br>
+        4. Gas flow shutdown system triggers<br>
+        5. Keeps your home safe
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Pricing</h2>
+    <div class="card">
+        <h3>Smart LPG Gas Detector</h3>
+        <p>Complete safety device for home kitchens</p>
+        <h2 style="color:#22c55e;">₹999 Only</h2>
+
+        <a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20to%20buy%20LPG%20Gas%20Detector">
+            Order Now
+        </a>
+    </div>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <div class="card">
+        <p>📞 WhatsApp: +91-9509300726</p>
+        <p>📧 Email: support@Detectagas.com</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Smart Safety Devices | Save Lives with Technology
+</footer>
+
+</body>
+</html>
